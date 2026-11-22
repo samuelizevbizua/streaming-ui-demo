@@ -9,14 +9,14 @@ const HomeSection2 = () => {
       <div className={sectionStyles.container}>
         <div className={sectionStyles.frame}>
           <Image
-            src="/assets/home-stranger-things.jpg"
+            src="/netflix-clone/assets/home-stranger-things.jpg"
             width={500}
             height={100}
             alt="stranger things picture"
           />
           <div className={sectionStyles.download}>
             <Image
-              src="/assets/st-cover.png"
+              src="/netflix-clone/assets/st-cover.png"
               width={55}
               height={0}
               alt="stranger things cover picture"

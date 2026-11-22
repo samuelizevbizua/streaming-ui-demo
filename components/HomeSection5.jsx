@@ -8,7 +8,7 @@ const HomeSection5 = () => {
       <div className={`container ${sectionStyles.container}`}>
         <div className={sectionStyles.image}>
           <Image
-            src="/assets/kids-profile.png"
+            src="/netflix-clone/assets/kids-profile.png"
             width={500}
             height={100}
             alt="kids-profile picture"

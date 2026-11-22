@@ -26,7 +26,7 @@ const HomeSection2 = () => {
               type="video/mp4"
             />
           </video>
-          <Image src="/assets/video-frame.png" width={500} height={0} alt="video-frame"/>
+          <Image src="/netflix-clone/assets/video-frame.png" width={500} height={0} alt="video-frame"/>
         </div>
       </div>
     </div>
