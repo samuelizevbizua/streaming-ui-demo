@@ -13,20 +13,8 @@ const HomeSection2 = () => {
           </p>
         </div>
         <div className={sectionStyles.video}>
-          <video
-            data-uia="nmhp-card-animation-asset-video"
-            autoPlay
-            playsInline
-            muted
-            loop
-            width={365}
-          >
-            <source
-              src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/video-tv-0819.m4v"
-              type="video/mp4"
-            />
-          </video>
-          <Image src="/netflix-clone/assets/video-frame.png" width={500} height={0} alt="video-frame"/>
+
+          <Image src="/streaming-ui-demo/assets/video-frame.png" width={500} height={0} alt="video-frame"/>
         </div>
       </div>
     </div>

@@ -1,8 +1,9 @@
+import DemoBanner from '../components/DemoBanner'
 import '../styles/globals.css'
 
 const _app = ({Component, pageProps}) => {
   return (
-    <Component {...pageProps}/>
+    <><DemoBanner /><Component {...pageProps}/></>
   )
 }
 

@@ -1,17 +1,10 @@
 import getStartedStyles from "../styles/GetStarted.module.css";
 
-const GetStarted = () => {
-  return (
-    <div className={getStartedStyles["get-started"]}>
-      <p className={`base-text ${getStartedStyles.ready}`}>
-        Ready to watch? Enter your email to create or restart your membership.
-      </p>
-      <form className={getStartedStyles.form}>
-        <input type="email" placeholder="Email address" />
-        <button type="submit" className="base-button">Get Started &nbsp;<i className="fa-solid fa-greater-than"></i></button>
-      </form>
-    </div>
-  );
-};
+const GetStarted = () => (
+  <div className={getStartedStyles["get-started"]}>
+    <p className={`base-text ${getStartedStyles.ready}`}>Explore this streaming interface demo. No account or personal information is needed.</p>
+    <a className="base-button" href="https://samuelizevbizua.github.io/" style={{ display: "inline-grid", placeItems: "center" }}>View Portfolio</a>
+  </div>
+);
 
 export default GetStarted;

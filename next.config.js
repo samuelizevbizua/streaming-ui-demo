@@ -2,7 +2,7 @@
 const nextConfig = {
   output: 'export',
   trailingSlash: true,
-  basePath: '/netflix-clone',
+  basePath: '/streaming-ui-demo',
   images: { unoptimized: true },
 }
 
